@@ -1,0 +1,56 @@
+@define-color background    rgba(0, 0, 0, 0);
+@define-color waybarBg      rgba(0, 0, 0, 0.60);
+@define-color foreground    #c8c8cc;
+@define-color surface       #606068;
+@define-color inactive      #141418;
+
+@define-color accent_orange  #b8a068;
+@define-color accent_green   #70a878;
+@define-color accent_blue    #88a0b8;
+@define-color accent_critical #b06070;
+
+#waybar {
+  background-color: @waybarBg;
+}
+
+#battery.charging,
+#battery.plugged {
+  color: #6dce8a;
+}
+
+#battery.warning:not(.charging) {
+  color: #f7c553;
+}
+
+#battery.critical:not(.charging) {
+  color: #ef5d67;
+}
+
+#pulseaudio.muted {
+  color: @accent_critical;
+}
+
+#network.disconnected {
+  color: @accent_critical;
+}
+
+#workspaces button.active {
+  border-bottom: 1px solid @foreground;
+  padding-bottom: 1px;
+}
+
+tooltip {
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+tooltip label {
+  color: @foreground;
+}
+
+#tray menu {
+  background-color: rgba(0, 0, 0, 0.85);
+  color: @foreground;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}

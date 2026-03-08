@@ -1,0 +1,29 @@
+accent = "#88a0b8"          # Omarchy UI accent: links, focused controls, active states
+cursor = "#c8c8cc"          # Cursor color in terminal templates
+foreground = "#c8c8cc"      # Primary text color used across Omarchy templates
+background = "#000000"      # Default background for terminals and themed UI surfaces
+
+selection_foreground = "#c8c8cc"    # Text color for selections (terminal + UI selection states)
+selection_background = "#1e2028"    # Selection background used in terminal templates
+
+# Base16-aligned 16-color palette.
+# Omarchy templates map these to terminal color0-15 and Base16 base00-base0F.
+# Keep the semantic roles in mind when swapping colors.
+
+color0  = "#141418"  # base00 - Deep background; primary canvas for terminals
+color1  = "#b06070"  # base08 - Error/critical accents (alerts, destructive states)
+color2  = "#70a878"  # base0B - Success/positive accents (ok, added, confirm)
+color3  = "#b8a068"  # base0A - Warning/attention accents
+color4  = "#88a0b8"  # base0D - Primary accent (links, active, emphasis)
+color5  = "#a080a8"  # base0E - Secondary accent (special highlights)
+color6  = "#78a8a4"  # base0C - Informational accents (hints, secondary highlights)
+color7  = "#c8c8cc"  # base05 - Default foreground for terminal text
+
+color8  = "#606068"  # base03 - Dim text, inactive UI, subtle borders
+color9  = "#c87888"  # base08 - Bright/error variant
+color10 = "#88b890"  # base0B - Bright/success variant
+color11 = "#d0b880"  # base0A - Bright/warning variant
+color12 = "#a0b8d0"  # base0D - Bright primary accent variant
+color13 = "#b898c0"  # base0E - Bright secondary accent variant
+color14 = "#90c0b8"  # base0C - Bright informational accent variant
+color15 = "#e0e0e4"  # base07 - Highest-contrast text for headers and strong emphasis

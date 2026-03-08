@@ -1,0 +1,48 @@
+[window]
+decorations = "none"
+padding     = { x = 10, y = 8 }
+opacity     = 0.48
+
+[font]
+normal  = { family = "CaskaydiaMono Nerd Font Propo", style = "Regular" }
+bold    = { family = "CaskaydiaMono Nerd Font Propo", style = "Bold" }
+italic  = { family = "CaskaydiaMono Nerd Font Propo", style = "Italic" }
+size    = 10.0
+
+[colors]
+
+[colors.primary]
+background = "#000000"
+foreground = "#c8c8cc"
+
+[colors.cursor]
+text   = "#141418"
+cursor = "#c8c8cc"
+
+[colors.selection]
+text       = "#c8c8cc"
+background = "#1e2028"
+
+[colors.vi_mode_cursor]
+text   = "#141418"
+cursor = "#a0b8d0"
+
+[colors.normal]
+black   = "#141418"
+red     = "#b06070"
+green   = "#70a878"
+yellow  = "#b8a068"
+blue    = "#88a0b8"
+magenta = "#a080a8"
+cyan    = "#78a8a4"
+white   = "#c8c8cc"
+
+[colors.bright]
+black   = "#606068"
+red     = "#c87888"
+green   = "#88b890"
+yellow  = "#d0b880"
+blue    = "#a0b8d0"
+magenta = "#b898c0"
+cyan    = "#90c0b8"
+white   = "#e0e0e4"
