@@ -1,0 +1,41 @@
+# Phantom – blueprint-style wireframe prompt with muted phantom colors
+# Box-drawing structure in softer blues, teals, and pink accent.
+
+add_newline = true
+command_timeout = 200
+
+format = """[┌─](#606068) $directory$git_branch$git_status$cmd_duration
+[└─](#606068) $character"""
+
+[character]
+success_symbol = "[▸](bold #88a0b8)"
+error_symbol = "[▸](bold #b06070)"
+vimcmd_symbol = "[▸](bold #70a878)"
+
+[directory]
+style = "#78a8a4"
+format = "[$path]($style)"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #78a8a4"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style) "
+
+[git_branch]
+format = " [├](#606068) [$branch]($style)"
+style = "italic #a080a8"
+
+[git_status]
+format = " [$all_status]($style)"
+style = "#b8a068"
+ahead = "↑${count} "
+behind = "↓${count} "
+conflicted = "✖ "
+untracked = "? "
+modified = "~ "
+staged = "+ "
+deleted = "- "
+stashed = "≡ "
+
+[cmd_duration]
+format = " [├](#606068) [$duration]($style)"
+style = "dimmed #c8c8cc"
